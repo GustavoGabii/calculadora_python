@@ -15,6 +15,7 @@ Este é um projeto de aprendizado que desenvolvi para praticar Python e dar meus
 ## Tecnologias utilizadas
 
 - Python 3
+- Vscode
 - Tkinter
 
 ## Como executar
