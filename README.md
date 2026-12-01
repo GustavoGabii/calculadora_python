@@ -15,7 +15,7 @@ Este é um projeto de aprendizado que desenvolvi para praticar Python e dar meus
 ## Tecnologias utilizadas
 
 - Python 3
-- Vscode
+- Utilize o Vscode
 - Tkinter
 
 ## Como executar
@@ -24,3 +24,4 @@ Este é um projeto de aprendizado que desenvolvi para praticar Python e dar meus
 
    ```bash
    git clone https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO.git
+2 - Em seguida abra o ambiente para o rodar o código e rode o programa pricipal
